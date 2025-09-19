@@ -1,4 +1,4 @@
-# Ubuntu_Requests
+# Week-6-assignment
 # 🖼️ Secure Image Downloader
 
 A robust and secure Python-based command-line tool for downloading images from the web with built-in safety checks and duplicate prevention.
